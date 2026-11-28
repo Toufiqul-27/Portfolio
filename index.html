@@ -19,6 +19,17 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <script defer src="./script.js"></script>
+<style>
+.hero-title-wrap h1 {font-family:Georgia,serif;font-weight:500;letter-spacing:-.065em;line-height:.91;font-size:clamp(4.2rem,9vw,8rem)}
+.hero-title-wrap .gradient-text,.section-intro em {color:#8ee7ca;background:none;-webkit-text-fill-color:currentColor;font-style:italic}
+[data-theme="light"] .gradient-text,[data-theme="light"] .section-intro em {color:#16624e}
+.hero .portrait-surface {border-radius:48% 48% 1.25rem 1.25rem;overflow:hidden;box-shadow:0 18px 54px #07191442}
+.hero .button-primary {background:#9ce9d0;color:#10251d;border-color:#9ce9d0}
+.project-card {border-top:3px solid #60b59c}
+.section-intro h2 {letter-spacing:-.045em}
+.proof-item a {color:inherit;text-decoration:none}
+.proof-item a:hover {text-decoration:underline}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -51,11 +62,11 @@
       <div class="hero-copy">
         <p class="availability"><span class="pulse-dot" aria-hidden="true"></span> Open to internships & entry-level roles</p>
         <div class="hero-title-wrap">
-          <p class="hero-kicker">HELLO, I'M TOUFIQUL</p>
-          <h1 id="heroHeading">I build software<br>with <span class="gradient-text">purpose.</span></h1>
+          <p class="hero-kicker">BACKEND DEVELOPMENT / OPEN SOURCE</p>
+          <h1 id="heroHeading">Toufiqul<br><span class="gradient-text">Islam.</span></h1>
         </div>
-        <p class="hero-lead">I'm <strong>Toufiqul Islam</strong>, a CSE student interested in backend systems, practical web applications, and open-source development.</p>
-        <p class="hero-sub">I work with Java, C++ and SQL, and I'm developing my web engineering skills through hands-on projects.</p>
+        <p class="hero-lead">I build <strong>TypeScript APIs</strong> and work on the open-source tools behind them.</p>
+        <p class="hero-sub">I study Computer Science and Engineering at Southeast University. My recent work ranges from PostgreSQL-backed apps to fixing how Fastify CLI starts an application.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#work">See my projects <span aria-hidden="true">↗</span></a>
           <a class="button button-outline" href="https://github.com/Toufiqul-27" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .8A11.2 11.2 0 0 0 8.46 22.63c.56.1.77-.24.77-.54v-2.08c-3.13.68-3.79-1.33-3.79-1.33-.52-1.32-1.26-1.67-1.26-1.67-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.16 1.74 1.16 1.02 1.73 2.68 1.23 3.33.94.1-.74.4-1.24.72-1.53-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.24 1.16-3.03-.12-.28-.51-1.44.11-2.99 0 0 .95-.3 3.08 1.15a10.71 10.71 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.55.23 2.71.11 2.99.73.79 1.16 1.8 1.16 3.03 0 4.34-2.63 5.3-5.14 5.58.42.36.77 1.06.77 2.14v3.18c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg> GitHub profile</a>
@@ -79,7 +90,7 @@
     </div>
     <div class="container">
       <div class="proof-strip" aria-label="At a glance">
-        <div class="proof-item"><span class="proof-number">02</span><span>Upstream pull requests<br><strong>merged</strong></span></div>
+        <div class="proof-item"><span class="proof-icon" aria-hidden="true">↗</span><a href="https://github.com/fastify/fastify-cli/pull/935">Fastify CLI<br><strong>Merged contribution</strong></a></div>
         <div class="proof-item"><span class="proof-number">04</span><span>Projects selected<br><strong>for review</strong></span></div>
         <div class="proof-item proof-item-wide"><span class="proof-icon" aria-hidden="true">↗</span><span><strong>Computer Science & Engineering</strong><br>Southeast University · Bangladesh</span></div>
       </div>
@@ -89,8 +100,8 @@
   <section class="section work-section" id="work" aria-labelledby="workHeading">
     <div class="container">
       <div class="section-intro reveal">
-        <div><p class="section-label"><span>01</span> / SELECTED WORK</p><h2 id="workHeading">A few things<br>I've <em>worked on.</em></h2></div>
-        <p>Real code, clear scope, and the engineering concepts behind each project. Choose a category or open a project brief to explore.</p>
+        <div><p class="section-label"><span>01</span> / SELECTED WORK</p><h2 id="workHeading">Selected <em>projects.</em></h2></div>
+        <p>Filter by area or open a project to explore its implementation.</p>
       </div>
       <div class="filter-toolbar reveal" role="group" aria-label="Filter projects">
         <div class="filter-buttons">
